@@ -1,0 +1,23 @@
+[
+  {
+    "name": "example-wiki",
+    "path": "/garage/wiki-local/example-wiki",
+    "description": "Example local wiki project. Replace this entry with your own Syncthing-backed vault path.",
+    "genre": "personal-journal",
+    "filingGuidance": "Use this project for local notes, voice transcripts, and generated wiki pages.",
+    "knowledgePriority": "Prefer firsthand notes and local project context.",
+    "resourceRecencyBias": "neutral",
+    "resourceRecencyWindowDays": 0,
+    "categories": [
+      "entries",
+      "people",
+      "places",
+      "topics",
+      "tasks",
+      "resources"
+    ],
+    "primaryUrl": "",
+    "primaryLabel": "",
+    "primarySummary": ""
+  }
+]

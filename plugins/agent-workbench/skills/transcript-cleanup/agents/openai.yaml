@@ -1,0 +1,4 @@
+name: transcript-cleanup
+display_name: Transcript Cleanup
+description: Deterministic post-transcription cleanup for stage directions and other high-confidence non-entity transcript noise with grouped receipts.
+default_prompt: Clean this transcript conservatively. Preserve the raw transcript, remove deterministic stage-direction noise, keep non-entity cleanup high confidence only, and emit a grouped receipt plus cleaned output path.

@@ -1,0 +1,17 @@
+[Unit]
+Description=Obsidian Browser Wiki
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/wiki-local
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+Environment=CODEX_NODE_BIN=/usr/bin/node
+Environment=CODEX_JS=/usr/local/lib/node_modules/@openai/codex/bin/codex.js
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+Environment=PORT=3080
+
+[Install]
+WantedBy=default.target

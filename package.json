@@ -1,0 +1,15 @@
+{
+  "name": "obsidian-browser-wiki",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js && node -e \"require('./lib/write-coordinator'); require('./lib/matter-utils'); require('./lib/youtube-import-server')\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.89.0",
+    "d3": "^7.9.0",
+    "express": "^5.2.1",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.1"
+  }
+}

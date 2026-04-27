@@ -1,0 +1,4 @@
+name: youtube-url-import-orchestrator
+display_name: YouTube URL Import Orchestrator
+description: Durable YouTube URL import orchestration with monitored worker subprocesses, resumable state, and final wiki handoff through the existing create-with-ai application path.
+default_prompt: Import this YouTube URL end to end. Keep durable state under /tmp, monitor each bounded worker subprocess, resume safely when prior artifacts already exist, route to the correct project, and finish by handing the processed transcript into the existing application create-with-ai flow.

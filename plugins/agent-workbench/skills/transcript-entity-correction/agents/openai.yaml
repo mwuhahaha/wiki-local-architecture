@@ -1,0 +1,4 @@
+name: transcript-entity-correction
+display_name: Transcript Entity Correction
+description: Resolve likely transcript name and tool mistakes using context, priority resources, primary-source-first search, grouped review, and auditable receipts.
+default_prompt: Review this transcript or transcript-derived draft for likely mistakes in names of people, tools, companies, products, talk titles, and event/session names. Ask first for any priority resources and whether high-confidence auto-apply is allowed when the run is explicit, then produce grouped correction proposals with evidence and a revertable receipt.

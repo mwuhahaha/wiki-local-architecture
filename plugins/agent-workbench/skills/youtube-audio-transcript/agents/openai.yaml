@@ -1,0 +1,3 @@
+display_name: YouTube Audio Transcript
+short_description: Fetch transcript-backed YouTube metadata with layered fallbacks
+default_prompt: Use YouTube Audio Transcript to fetch a transcript-backed JSON bundle for this YouTube URL.

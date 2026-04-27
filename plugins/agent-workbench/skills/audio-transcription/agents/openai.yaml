@@ -1,0 +1,4 @@
+name: audio-transcription
+display_name: Audio Transcription
+description: Durable local audio transcription with normalization, auto-chunking, resumability, detach support, and progress reporting.
+default_prompt: Transcribe this local audio source with the repo's durable audio-transcription workflow. Normalize it if needed, chunk it automatically when the duration exceeds 40 minutes, keep the run alive if detachment is appropriate, and report progress plus final transcript paths and diagnostics.
