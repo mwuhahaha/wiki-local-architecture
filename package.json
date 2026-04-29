@@ -6,7 +6,7 @@
     "test": "node --check server.js && node -e \"require('./lib/write-coordinator'); require('./lib/matter-utils'); require('./lib/youtube-import-server')\""
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.89.0",
+    "@anthropic-ai/sdk": "^0.91.1",
     "d3": "^7.9.0",
     "express": "^5.2.1",
     "gray-matter": "^4.0.3",
